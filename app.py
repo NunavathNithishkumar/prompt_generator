@@ -7,7 +7,7 @@ import io
 st.set_page_config(page_title="AI Calling Agent Prompt Generator", layout="centered")
 
 # --- Gemini API Configuration ---
-genai.configure(api_key="AIzaSyAp7g4ciXqEEMvtFQXfYOi3-vQddUF5wqI")
+genai.configure(api_key="AIzaSyDP4tWvHK_YvXGvWvGmtxApjsY8Lo5UhAs")
 model = genai.GenerativeModel(model_name="models/gemini-1.5-flash")
 
 st.title("📞 AI Calling Agent Prompt Generator")
